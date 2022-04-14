@@ -11,11 +11,6 @@ These environments are defined as a set of required libraries in the _requiremen
 2. Then run the corresponding `activate` script in your venv folder 
 3. Once this has been done, install the corresponding dependencies using `pip install -r my_requirements.txt`
 
-Several requirements have been defined within the folder requirements.
-1. **Base:** These are the production requirements.
-2. **Development:** Has requirements such as formatters and linters.
-3. **Testing:** Specifies the requirements that are needed in order to perform tests and static analysis.
-
 ## VSCode Environment
 ### Launch
 ```javascript
